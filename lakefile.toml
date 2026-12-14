@@ -1,0 +1,18 @@
+name = "imbrie-release"
+version = "0.1.0"
+defaultTargets = ["ImbrieStatements", "ImbrieStatementsCheck", "imbrie"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "ImbrieStatements"
+
+[[lean_lib]]
+name = "ImbrieStatementsCheck"
+
+[[lean_lib]]
+name = "imbrie"
+globs = ["imbrie.+"]
